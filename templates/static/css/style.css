@@ -1,0 +1,111 @@
+/* General Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #93f5a8;
+    color: rgb(247, 149, 149);
+    line-height: 1.6;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+/* Question Styling */
+p {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+/* Radio Buttons & Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="radio"]:checked + label,
+label:hover {
+    background-color: #e8f5e9;
+    border-left: 5px solid #2e7d32;
+}
+
+/* Textarea Styling */
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 1em;
+    resize: vertical;
+    background:rgb(131, 250, 141);
+}
+
+/* Button Styling */
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background-color: #2e7d32;
+    color: white;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+/* Horizontal Rule */
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 2px solid #2e7d32;
+}
+
+/* Results Page */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #e8f5e9;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-left: 5px solid #2e7d32;
+    border-radius: 5px;
+}
+
+li strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Correct & Incorrect Answers */
+li.correct {
+    border-left-color: #2e7d32;
+}
+
+li.incorrect {
+    border-left-color: #c62828;
+    background-color: #ffebee;
+}
+

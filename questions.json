@@ -1,0 +1,43 @@
+[
+    {
+        "id": "q1",
+        "type": "multiple-choice",
+        "question": "How many books are in the Bible?",
+        "options": ["66", "56", "86", "70"],
+        "answer": "66"
+    },
+    {
+        "id": "q2",
+        "type": "multiple-choice",
+        "question": "What is the last book in the Old Testament?",
+        "options": ["Jude", "Samuel", "Malachi", "Revelations"],
+        "answer": "Malachi"
+    },
+    {
+        "id": "q3",
+        "type": "text",
+        "question": "Write John 3:16.",
+        "answer": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life."
+    },
+    {
+        "id": "q4",
+        "type": "multiple-choice",
+        "question": "Who was the first king of Israel?",
+        "options": ["David", "Saul", "Solomon", "Abraham"],
+        "answer": "Saul"
+    },
+    {
+        "id": "q5",
+        "type": "multiple-choice",
+        "question": "What is the shortest verse in the Bible?",
+        "options": ["Jesus wept", "Pray without ceasing", "God is love", "Rejoice always"],
+        "answer": "Jesus wept"
+    },
+    {
+        "id": "q6",
+        "type": "multiple-choice",
+        "question": "How many days did God take to create the world?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "6"
+    }
+]

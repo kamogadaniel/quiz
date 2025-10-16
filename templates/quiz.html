@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Christian Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Christian Quiz</h1>
+    <form action="/submit" method="post">
+        {% for q in questions %}
+            <hr>
+            <p>{{ loop.index }}. {{ q.question }}</p>
+
+            {% if q.type == "multiple-choice" %}
+                {% for option in q.options %}
+                    <label>
+                        <input type="radio" name="{{ q.id }}" value="{{ option }}" required>
+                        {{ option }}
+                    </label><br>
+                {% endfor %}
+            {% elif q.type == "text" %}
+                <textarea name="{{ q.id }}" rows="3" cols="50" required></textarea>
+            {% endif %}
+        {% endfor %}
+
+        <hr>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
